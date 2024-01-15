@@ -1,6 +1,6 @@
 Cooked Bamboo | 3 Hunger 1.8 Saturation
 
-![](https://raw.githubusercontent.com/Moralle/ImageRepository/main/cooked_bamboo.png?token=GHSAT0AAAAAACMBIJNSWMMCSOAU4YNHBBYIZNFL3PQ)
+![](https://github.com/Moralle/ImageRepository/blob/main/cooked_bamboo.png?raw=true)
 
 Cooked Beetroot | 4 Hunger 3.2 Saturation
 
