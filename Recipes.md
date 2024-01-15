@@ -22,6 +22,10 @@ Cooked Turtle Egg | 8 Hunger 12.8 Saturation
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/b5.png?raw=true)
 
+Cooked Sniffer Egg | 9 Hunger 9 Saturation
+
+![](https://github.com/Moralle/ImageRepository/blob/main/2024-01-15_16.23.22.png?raw=true)
+
 Cactus Slice | 3 Hunger 3.6 Saturation | 50% to do 1 heart of damage
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/cactus_slice.png?raw=true)
@@ -266,6 +270,10 @@ Chocolate | 2 Hunger 0.8 Saturation | 30% to clear Hunger when eaten
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.45.png?raw=true)
 
+Pitcher Praline | 1 Hunger 1.2 Saturation | Clears Mining Fatigue when eaten
+
+![](https://github.com/Moralle/ImageRepository/blob/main/2024-01-15_16.24.05.png?raw=true)
+
 Sword Lollipop | 8 Hunger 2.4 Saturation | Does not work like an actual sword
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.39.png?raw=true)
@@ -357,6 +365,10 @@ Chorus Juice | 1 Hunger 7.2 Saturation | Randomly teleports you like a Chorus Fr
 Leaf Tea | 1 Hunger 9.6 Saturation | Requires both Birch and Spruce Leaves
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.04.png?raw=true)
+
+Cherry Blossom Tea | 1 Hunger 10.8 Saturation
+
+![](https://github.com/Moralle/ImageRepository/blob/main/2024-01-15_16.24.19.png?raw=true)
 
 Flower Tea | 1 Hunger 16 Saturation | Each flower is required
 
