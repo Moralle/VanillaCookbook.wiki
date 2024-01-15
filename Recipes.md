@@ -8,117 +8,117 @@ Cooked Beetroot | 4 Hunger 3.2 Saturation
 
 Cooked Egg | 4 Hunger 3.6 Saturation
 
-![cooked_egg](https://github.com/Moralle/VanillaCookbook/assets/29687693/921a2697-bef2-45cc-a6f6-d34a5bab6495)
+![](https://github.com/Moralle/ImageRepository/blob/main/cooked_egg.png?raw=true)
 
 Grilled Melon | 4 Hunger 3.6 Saturation
 
-![b3_-_Kopie](https://github.com/Moralle/VanillaCookbook/assets/29687693/36ff050a-fdf6-49c9-a8fc-5ceffe7efa52)
+![](https://github.com/Moralle/ImageRepository/blob/main/b3_-_Kopie.png?raw=true)
 
 Baked Apple | 6 Hunger 4.8 Saturation
 
-![b4_-_Kopie](https://github.com/Moralle/VanillaCookbook/assets/29687693/65377e78-186c-4265-b665-97b1c953b5a7)
+![](https://github.com/Moralle/ImageRepository/blob/main/b4_-_Kopie.png?raw=true)
 
 Cooked Turtle Egg | 8 Hunger 12.8 Saturation
 
-![b5](https://github.com/Moralle/VanillaCookbook/assets/29687693/7653a6f4-0a5a-423f-8311-d7a3425d030b)
+![](https://github.com/Moralle/ImageRepository/blob/main/b5.png?raw=true)
 
 Cactus Slice | 3 Hunger 3.6 Saturation | 50% to do 1 heart of damage
 
-![cactus_slice](https://github.com/Moralle/VanillaCookbook/assets/29687693/b73e8559-5bf0-4ff2-bb01-1a9081aca758)
+![](https://github.com/Moralle/ImageRepository/blob/main/cactus_slice.png?raw=true)
 
 Cooked Cactus Slice | 8 Hunger 12 Saturation | 25% to do 0.5 hearts of damage
 
-![cooked_cactus_slice](https://github.com/Moralle/VanillaCookbook/assets/29687693/c5f5a34a-e9fb-4cdd-971f-0069bfd89522)
+![](https://github.com/Moralle/ImageRepository/blob/main/cooked_cactus_slice.png?raw=true)
 
 Cheese | 3 Hunger 1.8 Saturation | Clears potion effects
 
-![cheeseUpdate](https://github.com/Moralle/VanillaCookbook/assets/29687693/a4705d24-f5e5-45a6-a14d-f4ae2661b2ee)
+![](https://github.com/Moralle/ImageRepository/blob/main/cheeseUpdate.png?raw=true)
 
 Garden Soup | 6 Hunger 7.2 Saturation
 
-![2022-05-08_10 19 26](https://github.com/Moralle/VanillaCookbook/assets/29687693/a66109c2-cdd9-4096-9465-059900bb12cb)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.19.26.png?raw=true)
 
 Pumpkin Soup | 4 Hunger 6 Saturation
 
-![2022-05-08_10 17 27](https://github.com/Moralle/VanillaCookbook/assets/29687693/4a0253f8-c8c9-44d2-879e-0dcdc074a074)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.27.png?raw=true)
 
 Fish Stew | 6 Hunger 2.4 Saturation
 
 (Any raw fish)
 
-![2020-09-09_21 58 25](https://github.com/Moralle/VanillaCookbook/assets/29687693/0aa3d19b-1d3b-4b2c-8831-75c9403fc089)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_21.58.25.png?raw=true)
 
 Vegetable Stew | 8 Hunger 12.8 Saturation
 
 (Any mushroom. Potato and Beetroot are interchangeable for each other)
 
-![2022-05-08_12 58 48](https://github.com/Moralle/VanillaCookbook/assets/29687693/81ffbb15-840a-46fc-adf2-9a209fd5f0e1)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.48.png?raw=true)
 
 Meaty Stew | 7 Hunger 14 Saturation
 
 (Any meat)
 
-![image](https://github.com/Moralle/VanillaCookbook/assets/29687693/8b089e00-9f26-44df-bd5e-072db3b0c073)
+![](https://github.com/Moralle/ImageRepository/blob/main/image.png?raw=true)
 
 Chicken Soup | 6 Hunger 9.6 Saturation
 
-![2022-05-08_12 58 54](https://github.com/Moralle/VanillaCookbook/assets/29687693/3ce8a350-3925-45fc-8886-b57bb9566562)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.54.png?raw=true)
 
 Ink Soup | 3 Hunger 0.6 Saturation
 
-![2022-03-10_15 25 12](https://github.com/Moralle/VanillaCookbook/assets/29687693/a765f40b-f9c2-43fb-bd6b-56185c99e394)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.12.png?raw=true)
 
 Glow Ink Soup | 4 Hunger 1.2 Saturation
 
-![2022-03-10_15 25 16](https://github.com/Moralle/VanillaCookbook/assets/29687693/ceecdd13-2d8f-4f62-b208-ec6ca62d861a)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.16.png?raw=true)
 
 Fungus Stew | 6 Hunger 7.2 Saturation
 
 (Any 2 Fungi)
 
-![2022-03-10_15 25 20](https://github.com/Moralle/VanillaCookbook/assets/29687693/ee41408a-dc7a-4658-a8fa-04340eb2be8e)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.20.png?raw=true)
 
 Smoldering Stew | 3 Hunger 3.6 Saturation | 10 seconds of Fire Resistance
 
-![2022-03-10_15 25 24](https://github.com/Moralle/VanillaCookbook/assets/29687693/f0911d4e-62c9-4ce9-88f4-9f27c6cb0f10)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.24.png?raw=true)
 
 Plain Salad | 4 Hunger 2.4 Saturation
 
-![2022-03-10_15 25 28](https://github.com/Moralle/VanillaCookbook/assets/29687693/685c3be7-1120-4aea-8620-c77ba630497f)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.28.png?raw=true)
 
 Kelp Salad | 5 Hunger 6 Saturation
 
 (Any raw fish)
 
-![2020-09-09_21 59 14](https://github.com/Moralle/VanillaCookbook/assets/29687693/f6ddefd8-80b5-49fc-9df0-64324ec31791)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_21.59.14.png?raw=true)
 
 Fruit Salad | 6 Hunger 7.2 Saturation
 
-![2020-09-09_21 59 17](https://github.com/Moralle/VanillaCookbook/assets/29687693/3f534a4e-628d-4d52-a8f3-ce98d654c5c5)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_21.59.17.png?raw=true)
 
 Golden Fruit Salad | 8 Hunger 12 Saturation | Grants Instant Health 1
 
-![2022-03-10_15 25 33](https://github.com/Moralle/VanillaCookbook/assets/29687693/be2d249b-ae50-4b80-863d-de0eb1ee87b3)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.33.png?raw=true)
 
 Root Salad | 3 Hunger 0.6 Saturation
 
 (Each Root is required)
 
-![2020-09-09_21 59 23](https://github.com/Moralle/VanillaCookbook/assets/29687693/215e74bf-f990-4ac1-b076-e05bf5cc75eb)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_21.59.23.png?raw=true)
 
 Mashed Potatoes | 6 Hunger 7.8 Saturation
 
-![2022-05-08_12 57 30](https://github.com/Moralle/VanillaCookbook/assets/29687693/a85cbb99-cd5c-4ebe-b723-2a4ec00dd8aa)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.30.png?raw=true)
 
 Apple Sauce | 5 Hunger 6 Saturation
 
-![2022-05-08_12 58 43](https://github.com/Moralle/VanillaCookbook/assets/29687693/fa60dd6b-34f8-4a7f-af25-a9a7f208e9a3)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.43.png?raw=true)
 
 Mushroom Scrambled Eggs | 6 Hunger 7.2 Saturation
 
 (Any mushroom)
 
-![2022-05-08_12 57 302](https://github.com/Moralle/VanillaCookbook/assets/29687693/7ea8c37b-d3eb-42aa-8d2d-f0601da60a1c)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.302.png?raw=true)
 
 Pudding | 4 Hunger 4.8 Saturation
 
