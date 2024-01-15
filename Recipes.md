@@ -122,117 +122,117 @@ Mushroom Scrambled Eggs | 6 Hunger 7.2 Saturation
 
 Pudding | 4 Hunger 4.8 Saturation
 
-![2022-05-08_10 17 58](https://github.com/Moralle/VanillaCookbook/assets/29687693/500df2f6-ec3e-4a8e-914a-be7f4978d87d)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.58.png?raw=true)
 
 Chocolate Pudding | 4 Hunger 6 Saturation
 
-![2022-05-08_10 18 03](https://github.com/Moralle/VanillaCookbook/assets/29687693/f34f83ce-ae6a-4c02-8658-c3d5590818f1)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.03.png?raw=true)
 
 Jelly | 4 Hunger 3.6 Saturation
 
-![2022-03-10_15 25 46](https://github.com/Moralle/VanillaCookbook/assets/29687693/ec269e60-d5c8-4226-937b-451457a9f295)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.46.png?raw=true)
 
 Magma Jelly | 4 Hunger 3.6 Saturation
 
-![2022-03-10_15 25 49](https://github.com/Moralle/VanillaCookbook/assets/29687693/6e5538bc-f35a-405c-961d-d5df5bd06b81)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.25.49.png?raw=true)
 
 Apple Pie | 8 Hunger 4.8 Saturation
 
-![2022-05-08_10 18 07](https://github.com/Moralle/VanillaCookbook/assets/29687693/2aae426d-0887-4878-89c9-a3da74d00db0)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.07.png?raw=true)
 
 Beetroot Pie | 6 Hunger 3 Saturation
 
-![2022-05-08_12 59 16](https://github.com/Moralle/VanillaCookbook/assets/29687693/e36f85f6-ea4e-4ba3-933d-75672a84590d)
+![(https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.59.16.png?raw=true)
 
 Berry Pie | 7 Hunger 4.2 Saturation
 
-![2022-05-08_10 18 11](https://github.com/Moralle/VanillaCookbook/assets/29687693/10e07232-8f51-4edc-ae35-9ac93905437b)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.11.png?raw=true)
 
 Wart Pie | 6 Hunger 3 Saturation
 
-![2022-05-08_12 59 22](https://github.com/Moralle/VanillaCookbook/assets/29687693/f23641a0-1415-4199-a4e3-12ae6e381e07)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.59.22.png?raw=true)
 
 Poisonous Pie | 10 Hunger 14.4 Saturation | 15 seconds of Poison 3 and Nausea
 
-![2020-09-09_22 00 22](https://github.com/Moralle/VanillaCookbook/assets/29687693/acceed5f-5758-4e95-b91a-2717c11af18b)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.00.22.png?raw=true)
 
 Berry Cookie | 2 Hunger 0.4 Saturation
 
-![2020-09-09_22 00 27](https://github.com/Moralle/VanillaCookbook/assets/29687693/310080e1-9b6a-49da-a68d-dfcce2cd69f2)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.00.27.png?raw=true)
 
 Honey Cookie | 4 Hunger 0.8 Saturation
 
-![2020-09-09_22 00 30](https://github.com/Moralle/VanillaCookbook/assets/29687693/c59f2ce7-0f53-4096-b5f9-e4c9708cf176)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.00.30.png?raw=true)
 
 Potato Cookie | 2 Hunger 0.4 Saturation
 
-![2020-09-09_22 00 33](https://github.com/Moralle/VanillaCookbook/assets/29687693/d2531735-a378-4f8e-8fca-02113535ad35)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.00.33.png?raw=true)
 
 Pumpkin Cookie | 2 Hunger 0.4 Saturation
 
-![2020-11-26_18 22 14](https://github.com/Moralle/VanillaCookbook/assets/29687693/4bdf0cdb-bedc-48ad-822f-ef7b29246072)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-11-26_18.22.14.png?raw=true)
 
 Sunflower Seed Cookie | 2 Hunger 0.4 Saturation
 
-![2021-05-15_12 44 38](https://github.com/Moralle/VanillaCookbook/assets/29687693/3bfb91f9-eddf-4dd9-a02a-4fab8d907404)
+![](https://github.com/Moralle/ImageRepository/blob/main/2021-05-15_12.44.38.png?raw=true)
 
 Pancake | 5 Hunger 6.6 Saturation
 
-![pancake](https://github.com/Moralle/VanillaCookbook/assets/29687693/e698186d-7e68-4a5b-b1a5-e594e50207a1)
+![](https://github.com/Moralle/ImageRepository/blob/main/pancake.png?raw=true)
 
 Berry Pancake | 6 Hunger 7.2 Saturation
 
-![2022-05-08_12 58 21](https://github.com/Moralle/VanillaCookbook/assets/29687693/150a6689-1c93-4650-94db-9fc8fc1fb904)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.21.png?raw=true)
 
 Honey Pancake | 9 Hunger 12.6 Saturation
 
-![honeypancake](https://github.com/Moralle/VanillaCookbook/assets/29687693/7d01ccf0-2c3a-4041-a9bf-3fde6da2f1c6)
+![](https://github.com/Moralle/ImageRepository/blob/main/honeypancake.png?raw=true)
 
 Bacon Pancake | 8 Hunger 12.8 Saturation
 
-![2022-05-08_12 57 201](https://github.com/Moralle/VanillaCookbook/assets/29687693/9a4c8525-bc46-4171-a704-1e6c52cd7ab4)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.201.png?raw=true)
 
 Crêepe | 6 Hunger 7.8 Saturation
 
-![2022-05-08_12 58 032](https://github.com/Moralle/VanillaCookbook/assets/29687693/2fb24261-b8bf-4a56-bdae-8269a5bc9536)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.032.png?raw=true)
 
 Brownie | 6 Hunger 6.6 Saturation
 
-![2022-05-08_10 18 27](https://github.com/Moralle/VanillaCookbook/assets/29687693/37104d3c-1877-47f8-9d21-45d788244fd3)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.27.png?raw=true)
 
 Berry Brownie | 7 Hunger 7 Saturation
 
-![2022-05-08_10 18 31](https://github.com/Moralle/VanillaCookbook/assets/29687693/d4f0b8a2-5981-42c0-91ae-f2f74de4c50e)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.31.png?raw=true)
 
 Ice Cream | 2 Hunger 2.4 Saturation | Extinguishes you when on fire
 
-![2022-05-08_12 57 20](https://github.com/Moralle/VanillaCookbook/assets/29687693/c66def89-b591-42d7-a652-bf50e9861161)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.20.png?raw=true)
 
 Chocolate Ice Cream | 3 Hunger 3.6 Saturation | Extinguishes you when on fire
 
-![2022-05-08_12 58 14](https://github.com/Moralle/VanillaCookbook/assets/29687693/4d34998d-1551-410b-b383-8a2d88081750)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.14.png?raw=true)
 
 Berry Ice Cream | 2 Hunger 3.2 Saturation | Extinguishes you when on fire
 
-![2022-05-08_12 58 03](https://github.com/Moralle/VanillaCookbook/assets/29687693/06df4c72-039d-4075-84af-4d446a984b4a)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.58.03.png?raw=true)
 
 Neapolitan Ice Cream | 8 Hunger 12.8 Saturation | Extinguishes you when on fire
 
-![2022-05-08_10 18 19](https://github.com/Moralle/VanillaCookbook/assets/29687693/b5dd8a15-81b7-43d6-b045-f5c4fdfbc865)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.19.png?raw=true)
 
 Pumpsicle | 6 Hunger 5.4 Saturation | Extinguishes you when on fire
 
-![2020-11-26_18 22 23](https://github.com/Moralle/VanillaCookbook/assets/29687693/d2550766-d290-4a38-9a72-68d484715b89)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-11-26_18.22.23.png?raw=true)
 
 Snow Horn | 7 Hunger 8.4 Saturation | Extinguishes you when on fire
 
 Horn does not get consumed! Any goat horn is accepted
 
-![image (1)](https://github.com/Moralle/VanillaCookbook/assets/29687693/b4a2ecc2-0254-47ce-ab7a-a828c223e044)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(1).png?raw=true)
 
 Glazed Glow Berries | 6 Hunger 4.8 Saturation | Grants 20 seconds of Night Vision and Glowing
 
-![2022-03-10_15 23 53](https://github.com/Moralle/VanillaCookbook/assets/29687693/f7626e68-2994-4e54-ba3d-c636f8fe0c60)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.23.53.png?raw=true)
 
 Potato Chips | 2 Hunger 1.2 Saturation | 50% to clear Hunger when eaten
 
