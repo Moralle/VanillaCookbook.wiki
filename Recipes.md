@@ -146,7 +146,7 @@ Apple Pie | 8 Hunger 4.8 Saturation
 
 Beetroot Pie | 6 Hunger 3 Saturation
 
-![(https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.59.16.png?raw=true)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.59.16.png?raw=true)
 
 Berry Pie | 7 Hunger 4.2 Saturation
 
