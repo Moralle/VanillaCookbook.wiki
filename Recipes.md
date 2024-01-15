@@ -332,74 +332,72 @@ Netherite Apple | 4 Hunger 9.6 Saturation | 5 minutes of Resistance 3 and Fire R
 
 Apple Juice | 1 Hunger 7.2 Saturation
 
-![2022-05-08_10 16 19](https://github.com/Moralle/VanillaCookbook/assets/29687693/61eca8f3-4674-48d4-a01d-6f9f1368a07a)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.19.png?raw=true)
 
 Berry Juice | 1 Hunger 4.0 Saturation
 
-![2022-05-08_10 16 24](https://github.com/Moralle/VanillaCookbook/assets/29687693/17f0805b-7bca-4351-b753-f0ab6f776b3a)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.24.png?raw=true)
 
 Cactus Juice | 1 Hunger 4.8 Saturation
 
-![2022-05-08_10 16 32](https://github.com/Moralle/VanillaCookbook/assets/29687693/c404c10b-940c-4e23-8548-1aa030d19251)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.32.png?raw=true)
 
 Melon Juice | 1 Hunger 4.8 Saturation
 
-![2022-05-08_10 16 36](https://github.com/Moralle/VanillaCookbook/assets/29687693/7e1531d1-3cc0-4feb-a6cb-52cf643a0d32)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.36.png?raw=true)
 
 Sea Pickle Juice | 1 Hunger 3.6 Saturation
 
-![2022-05-08_10 16 39](https://github.com/Moralle/VanillaCookbook/assets/29687693/b451163d-5de0-414b-be2d-9091255fa08b)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.39.png?raw=true)
 
 Chorus Juice | 1 Hunger 7.2 Saturation | Randomly teleports you like a Chorus Fruit
 
-![2022-05-08_10 16 43](https://github.com/Moralle/VanillaCookbook/assets/29687693/287358d0-556c-4316-bcaf-9c2402a3513e)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.16.43.png?raw=true)
 
 Leaf Tea | 1 Hunger 9.6 Saturation | Requires both Birch and Spruce Leaves
 
-![2022-05-08_10 17 04](https://github.com/Moralle/VanillaCookbook/assets/29687693/3a08bc5f-9f32-40b8-b509-6e680f3330b4)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.04.png?raw=true)
 
 Flower Tea | 1 Hunger 16 Saturation | Each flower is required
 
-![2022-05-08_10 17 07](https://github.com/Moralle/VanillaCookbook/assets/29687693/34f0d4e3-ba65-438f-9bcd-4fe7a4da3a96)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.07.png?raw=true)
 
 Milk Bottle | 1 Hunger 2.4 Saturation | Clears potion effects
 
-![2022-05-08_10 17 13](https://github.com/Moralle/VanillaCookbook/assets/29687693/c0351b3b-582d-43f7-baa8-dd9be96bd8f1)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.17.13.png?raw=true)
 
 Chocolate Milk | 1 Hunger 4.8 Saturation | Clears potion effects
 
 (requires Milk Bottle specifically)
 
-![image (3)](https://github.com/Moralle/VanillaCookbook/assets/29687693/66c1b828-f846-46e5-b4c8-6c0494f18ace)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(3).png?raw=true)
 
 Berry Milk | 1 Hunger 4.8 Saturation | Clears potion effects
 
 (requires Milk Bottle specifically)
 
-![image (4)](https://github.com/Moralle/VanillaCookbook/assets/29687693/6a50fc0f-af84-4c98-b608-df32e6f6b383)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(4).png?raw=true)
 
 Apple Soda | 1 Hunger 14.4 Saturation | 20 seconds of Absorption 3
 
-![image (5)](https://github.com/Moralle/VanillaCookbook/assets/29687693/def9c34e-81b3-407e-91cf-d04f688f8650)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(5).png?raw=true)
 
 Berry Soda | 1 Hunger 9.6 Saturation | 20 seconds of Haste 2
 
-![image (6)](https://github.com/Moralle/VanillaCookbook/assets/29687693/b42edbe7-8f45-4296-bf67-a1a8f4276ac1)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(6).png?raw=true)
 
 Cactus Soda | 1 Hunger 12 Saturation | 20 seconds of Resistance 2
 
-![image (7)](https://github.com/Moralle/VanillaCookbook/assets/29687693/4324f589-524e-44c9-8458-bdf294628e6d)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(7).png?raw=true)
 
 Melon Soda | 1 Hunger 10.8 Saturation | Instant Health 2, 20 seconds of Regeneration
 
-![image (8)](https://github.com/Moralle/VanillaCookbook/assets/29687693/bf8db548-b9c9-49e4-a19c-2f08c39472a5)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(8).png?raw=true)
 
 Sea Pickle Soda | 1 Hunger 8 Saturation | 20 seconds of Dolphin's Grace
 
-![image (9)](https://github.com/Moralle/VanillaCookbook/assets/29687693/f4d406f7-a12a-49f9-b96c-06fc44953540)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(9).png?raw=true)
 
 Chorus Soda | 1 Hunger 14.4 Saturation | 20 seconds of Levitation 2 | Does not teleport you
 
-![image (10)](https://github.com/Moralle/VanillaCookbook/assets/29687693/2a685db1-8081-492e-8eb3-2068647bcaa3)
-
-How to obtain the easter egg item:
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(10).png?raw=true)
