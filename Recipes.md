@@ -236,99 +236,99 @@ Glazed Glow Berries | 6 Hunger 4.8 Saturation | Grants 20 seconds of Night Visio
 
 Potato Chips | 2 Hunger 1.2 Saturation | 50% to clear Hunger when eaten
 
-![2020-09-09_22 01 15](https://github.com/Moralle/VanillaCookbook/assets/29687693/384a3328-a872-4731-b2f2-53fca566b3c3)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.15.png?raw=true)
 
 Hot Potato Chips | 3 Hunger 1.8 Saturation | 50% to clear Hunger when eaten
 
-![2020-09-09_22 01 17](https://github.com/Moralle/VanillaCookbook/assets/29687693/2d6c7391-b627-4d86-9519-e1974a7b60b7)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.17.png?raw=true)
 
 Beet Chips | 2 Hunger 1.8 Saturation | 50% to clear Hunger when eaten
 
-![2020-09-09_22 01 19](https://github.com/Moralle/VanillaCookbook/assets/29687693/51aef94c-bcaf-4646-a172-59b9ea4c03f5)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.19.png?raw=true)
 
 Apple Chips | 2 Hunger 1.2 Saturation | 50% to clear Hunger when eaten
 
-![2022-05-08_12 56 59](https://github.com/Moralle/VanillaCookbook/assets/29687693/a0db1219-8643-4478-82ce-028487050e40)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.56.59.png?raw=true)
 
 Honey Candy | 4 Hunger 1.4 Saturation | 30% to clear Hunger when eaten
 
-![2020-09-09_22 01 30](https://github.com/Moralle/VanillaCookbook/assets/29687693/ea6769de-077b-46ef-aa4f-5c42cf6b07fe)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.30.png?raw=true)
 
 Berry Candy | 3 Hunger 0.6 Saturation | 30% to clear Hunger when eaten
 
-![2020-09-09_22 01 32](https://github.com/Moralle/VanillaCookbook/assets/29687693/58a4dce8-1461-41e0-b5d1-e63c496145bb)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.32.png?raw=true)
 
 Warped Gummy | 2 Hunger 0.4 Saturation | Removes Wither Effect.
 
-![image (2)](https://github.com/Moralle/VanillaCookbook/assets/29687693/2b4fa76c-2d7d-4227-a94d-66eb625adef4)
+![](https://github.com/Moralle/ImageRepository/blob/main/image%20(2).png?raw=true)
 
 Chocolate | 2 Hunger 0.8 Saturation | 30% to clear Hunger when eaten
 
-![2022-05-08_12 57 45](https://github.com/Moralle/VanillaCookbook/assets/29687693/3a984a27-2098-4c48-9ce1-e4fbdc81c422)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.45.png?raw=true)
 
 Sword Lollipop | 8 Hunger 2.4 Saturation | Does not work like an actual sword
 
-![2020-09-09_22 01 39](https://github.com/Moralle/VanillaCookbook/assets/29687693/dc6b299b-c712-447a-a1b6-463d83def391)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.39.png?raw=true)
 
 Trail Mix | 3 Hunger 1.2 Saturation
 
 (Any 4 Seeds)
 
-![2022-03-10_15 26 02](https://github.com/Moralle/VanillaCookbook/assets/29687693/9c40f827-e363-4888-9462-471627f0242d)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.26.02.png?raw=true)
 
 Hot Chicken Drumstick | 4 Hunger 4 Saturation
 
-![2022-03-10_15 26 08](https://github.com/Moralle/VanillaCookbook/assets/29687693/1ae8aa4d-4e2f-4373-9906-f316a7e6cd22)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.26.08.png?raw=true)
 
 Fish and Chips | 7 Hunger 9.8 Saturation
 
 (Any cooked fish)
 
-![2022-05-08_13 00 25](https://github.com/Moralle/VanillaCookbook/assets/29687693/c16dcfcf-c13f-4dfd-96a4-6a7e272a8fab)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_13.00.25.png?raw=true)
 
 Kebab | 9 Hunger 14.4 Saturation
 
 (Any meat, any mushroom)
 
-![2020-09-09_22 01 51](https://github.com/Moralle/VanillaCookbook/assets/29687693/bc87443b-def6-4689-b733-9a63b24ef0cb)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.51.png?raw=true)
 
 Meatloaf | 6 Hunger 11.4 Saturation
 
 (Any meat)
 
-![2020-09-09_22 01 53](https://github.com/Moralle/VanillaCookbook/assets/29687693/87bf128e-c97e-4a64-92d3-9587400a6541)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.53.png?raw=true)
 
 Meatball | 4 Hunger 4.8 Saturation
 
 (Any meat)
 
-![2022-05-08_12 57 542](https://github.com/Moralle/VanillaCookbook/assets/29687693/06023afe-ce1d-4c71-9323-0e4791252750)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.542.png?raw=true)
 
 Spicy Meatball | 5 Hunger 6 Saturation
 
 (Any meat)
 
-![2022-05-08_12 57 452](https://github.com/Moralle/VanillaCookbook/assets/29687693/219d7473-e1e4-4326-a5c9-0497b6354fb5)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.452.png?raw=true)
 
 French Toast | 4 Hunger 4.8 Saturation
 
-![2022-05-08_12 57 572](https://github.com/Moralle/VanillaCookbook/assets/29687693/81b2c709-10e8-4e48-8f7e-0ddbc0e5d7b4)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.572.png?raw=true)
 
 Potato Pancake | 4 Hunger 4 Saturation
 
-![2020-09-09_22 02 10](https://github.com/Moralle/VanillaCookbook/assets/29687693/87f32cec-7034-4bfd-8168-ec0cc03b5fff)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.02.10.png?raw=true)
 
 Stuffed Sea Pickle | 5 Hunger 6 Saturation | Clears potion effects
 
-![2022-05-08_13 00 37](https://github.com/Moralle/VanillaCookbook/assets/29687693/88659095-a2f6-4459-b94c-a7eca234a893)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_13.00.37.png?raw=true)
 
 Miner's Salad | 6 Hunger 1.8 Saturation
 
-![2022-03-10_15 26 31](https://github.com/Moralle/VanillaCookbook/assets/29687693/3344248f-2039-4d77-aa89-823f00bcd762)
+![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.26.31.png?raw=true)
 
 Netherite Apple | 4 Hunger 9.6 Saturation | 5 minutes of Resistance 3 and Fire Resistance, 2 minutes of Absorption 2, 10 seconds of Regeneration 2
 
-![2020-09-09_22 02 15](https://github.com/Moralle/VanillaCookbook/assets/29687693/c4318273-7688-4fad-ad9a-d18bab2f2f6f)
+![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.02.15.png?raw=true)
 
 Apple Juice | 1 Hunger 7.2 Saturation
 
