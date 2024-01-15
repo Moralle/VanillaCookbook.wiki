@@ -1,10 +1,10 @@
 Cooked Bamboo | 3 Hunger 1.8 Saturation
 
-![cooked_bamboo](https://github.com/Moralle/VanillaCookbook/assets/29687693/3c380245-89e5-464a-92e4-ae720e0de667)
+![](https://raw.githubusercontent.com/Moralle/ImageRepository/main/cooked_bamboo.png?token=GHSAT0AAAAAACMBIJNSWMMCSOAU4YNHBBYIZNFL3PQ)
 
 Cooked Beetroot | 4 Hunger 3.2 Saturation
 
-![b1](https://github.com/Moralle/VanillaCookbook/assets/29687693/33323501-cff0-44fb-81fa-97d55c74b8f9)
+![](https://github.com/Moralle/ImageRepository/blob/main/b1.png?raw=true)
 
 Cooked Egg | 4 Hunger 3.6 Saturation
 
