@@ -234,6 +234,10 @@ Horn does not get consumed! Any goat horn is accepted
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/image%20(1).png?raw=true)
 
+Sweet Skewer | 6 Hunger 1.8 Saturation
+
+![](https://github.com/Moralle/ImageRepository/blob/main/sweet_skewer.png?raw=true)
+
 Glazed Glow Berries | 6 Hunger 4.8 Saturation | Grants 20 seconds of Night Vision and Glowing
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.23.53.png?raw=true)
@@ -334,9 +338,13 @@ Miner's Salad | 6 Hunger 1.8 Saturation
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-03-10_15.26.31.png?raw=true)
 
-Netherite Apple | 4 Hunger 9.6 Saturation | 5 minutes of Resistance 3 and Fire Resistance, 2 minutes of Absorption 2, 10 seconds of Regeneration 2
+Netherite Apple | 4 Hunger 9.6 Saturation | 5 minutes of Resistance 2, Fire Resistance, and Haste 2, 2 minutes of Absorption 2
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.02.15.png?raw=true)
+
+Sculky Cheese | 3 Hunger 1.8 Saturation | Clears potion effects + Gains an additional 1 Hunger and 2 Saturation every 6 XP Levels (does not consume XP)
+
+![](https://github.com/Moralle/ImageRepository/blob/main/sculky_cheese.png?raw=true)
 
 Apple Juice | 1 Hunger 7.2 Saturation
 
