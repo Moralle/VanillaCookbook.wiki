@@ -278,6 +278,10 @@ Pitcher Praline | 1 Hunger 1.2 Saturation | Clears Mining Fatigue when eaten
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2024-01-15_16.24.05.png?raw=true)
 
+Cotton Candy | 2 Hunger 1.6 Saturation | Sends you flying into the air when eaten
+
+![](https://github.com/Moralle/ImageRepository/blob/main/cotton_candy.png?raw=true)
+
 Sword Lollipop | 8 Hunger 2.4 Saturation | Does not work like an actual sword
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.01.39.png?raw=true)
