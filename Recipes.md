@@ -336,6 +336,8 @@ Spicy Meatball | 5 Hunger 6 Saturation
 
 Raw Beet Meat | 3 Hunger 1.8 Saturation
 
+(Any mushroom)
+
 ![](https://github.com/Moralle/ImageRepository/blob/main/raw_beet_meat.png?raw=true)
 
 Cooked Beet Meat | 6 Hunger 12.6 Saturation
