@@ -156,6 +156,10 @@ Wart Pie | 6 Hunger 3 Saturation
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.59.22.png?raw=true)
 
+Ender Pie | 6 Hunger 4.2 Saturation | Teleports you like a Chorus Fruit, with a bias for viewing direction
+
+![](https://github.com/Moralle/ImageRepository/blob/main/ender_pie.png?raw=true)
+
 Poisonous Pie | 10 Hunger 14.4 Saturation | 15 seconds of Poison 3 and Nausea
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2020-09-09_22.00.22.png?raw=true)
@@ -207,6 +211,10 @@ Brownie | 6 Hunger 6.6 Saturation
 Berry Brownie | 7 Hunger 7 Saturation
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_10.18.31.png?raw=true)
+
+Chorus Roll | 8 Hunger 12 Saturation | Teleports you like a Chorus Fruit, with a bias for viewing direction
+
+![](https://github.com/Moralle/ImageRepository/blob/main/chorus_roll.png?raw=true)
 
 Ice Cream | 2 Hunger 2.4 Saturation | Extinguishes you when on fire
 
@@ -325,6 +333,14 @@ Spicy Meatball | 5 Hunger 6 Saturation
 (Any meat)
 
 ![](https://github.com/Moralle/ImageRepository/blob/main/2022-05-08_12.57.452.png?raw=true)
+
+Raw Beet Meat | 3 Hunger 1.8 Saturation
+
+![](https://github.com/Moralle/ImageRepository/blob/main/raw_beet_meat.png?raw=true)
+
+Cooked Beet Meat | 6 Hunger 12.6 Saturation
+
+![](https://github.com/Moralle/ImageRepository/blob/main/cooked_beet_meat.png?raw=true)
 
 French Toast | 4 Hunger 4.8 Saturation
 
